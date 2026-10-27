@@ -1,0 +1,66 @@
+package dsa.arrayprograms;
+
+import java.util.Arrays;
+
+public class MergeSortedArrays {
+
+    public static void main(String[] args) {
+
+        int[] a = {1, 3, 5};
+        int[] b = {2, 4, 6};
+
+        int[] mergeArray = new int[a.length + b.length];
+
+        int i=0;int j=0;int k=0;
+
+        while(i<a.length &&  j<b.length){
+
+
+
+                if(a[i]<b[j]){
+
+                    mergeArray[k]=a[i];
+
+                    i++;
+                }
+
+                else {
+                    mergeArray[k]=b[j];
+                    j++;
+
+                }
+
+                k++;
+
+
+
+
+        }
+
+        while (i < a.length) {
+            mergeArray[k] = a[i];
+            i++;
+            k++;
+        }
+
+
+        while (j < b.length) {
+            mergeArray[k] = b[j];
+            j++;
+            k++;
+        }
+
+    System.out.println(Arrays.toString(mergeArray));
+    }
+
+
+
+
+
+
+        }
+
+
+
+
+
