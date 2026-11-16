@@ -16,6 +16,8 @@ public class MoveZeros {
 
                position++;
 
+               System.out.println(nums[i]);
+
 
 
            }

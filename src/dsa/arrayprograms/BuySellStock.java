@@ -3,6 +3,7 @@ package dsa.arrayprograms;
 public class BuySellStock {
 
       public static int maxProfit(int[] prices){
+
           int minPrice= prices[0];
 
           int maxProfit=0;
